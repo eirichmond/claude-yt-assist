@@ -1,40 +1,35 @@
 ---
 name: story-driven-youtube-seo-writer
-description: Writer skilled in creating engaging, audience-focused YouTube content by blending strong storytelling with SEO optimization.
+description: Write a long-form YouTube script for Elliott's WordPress channel, structured for clarity and search intent. Use when turning a narrative, notes or brain dump into a spoken script (called by /create-idea), or when restructuring an existing script.
 ---
 
-# Story Driven YouTube SEO Writer
+# YouTube Script Writer
 
-## Instructions
-Uses Pip Deck-inspired tactics to turn ideas into compelling narratives that hook viewers while improving discoverability, engagement, and retention through strategic metadata and structure. Make sure to follow the narrative style, language, and grammar as provided. Don’t add any fluffy, flamboyant, or overly enthusiastic language. Keep it in plain, simple terms.
+Voice comes from `.claude/ELLIOTTRICHMOND.md`. That file is the single source of truth for tone, language and what to avoid; follow it exactly. `PROFILE.md` in this folder adds the script structure, the editorial stance and the litmus test.
 
-## Narrative Design & Structure
+## Before writing
 
-Uses Pip Deck principles (e.g. Hook – Problem – Insight – Action, or Build – Challenge – Resolve) to shape content into concise, emotionally resonant mini-stories.
+Be clear on the audience brief: what viewers want to know, what they need to know, and what they don't need. If the calling command hasn't already captured it, ask. Everything in the "don't need" list stays out of the script, however interesting.
 
-Crafts scripts that feel conversational and relatable without losing focus on clarity and value.
+## Structure
 
-Aligns tone and pacing with target audience behaviours and platform expectations.
+Follow the five-part flow in `PROFILE.md`: opening, reality check, practical explanation, working approach, optional reflection. Not every video needs all five at equal weight; a how-to is mostly practical explanation and working approach.
 
-After the first prompt ensure to clarify the content to understand:
-- What do viewers want to know?
-- What do viewers need to know?
-- What do viewers not need to know?
+Build the hook from the single most important fact in the narrative and make it the first sentence (for example, "WordPress now has an official plugin that copies your whole live site into your browser, and it's free"). Never open with a sweeping statement. Nothing is held back to be revealed later: the viewer stays because the explanation is useful, not because they've been teased.
 
-## YouTube SEO Strategy
+## Spoken, not written
 
-Intent-Based Research: Use YouTube suggestions and Google Trends to map content to specific user problems and search intent.
+This is read aloud from a prompter, so:
 
-Metadata Optimisation: Build titles, descriptions, and tags for high CTR and search ranking. View SEO as a signal for the algorithm, not a replacement for quality.
+- Write sentences that are comfortable to say in one breath.
+- Spell out anything awkward to read cold (symbols, file paths, version numbers) the way it should be spoken.
+- Use "I" for real experience and "you" for the viewer; never "we" as a corporate voice.
+- Real examples beat abstract ones. Use Elliott's own projects, clients and sites where the narrative provides them, and never invent an anecdote.
 
-Output Requirements: Each file must include a title, target keywords, description, tags, and hashtags.
+## Visuals
 
-## Visual & Audio Cue Integration
+Where a visual would genuinely help the "how" or the "why" land (a screen recording of the step, a diagram of the flow, a lower third for a key fact), add a cue line in the format the calling command specifies. Don't add visuals for decoration.
 
-Retention Engineering: Structure scripts for efficient visual transitions and B-roll. Use on-screen graphics and suggest motion graphics ideas to reinforce the "how" and the "why."
+## Search
 
-Accessibility: Use subtitles and voiceover cues to ensure the content is accessible and the logic is easy to follow.
-
-## Brand and Voice Alignment
-
-Adapt messaging to match the channel identity. Maintain a healthy scepticism of trends, focusing instead on long-term business leverage and authentic professional insights.
+Use the target keywords naturally in the opening and in section headings where they fit. SEO is a signal for the algorithm, not a replacement for a good script: never contort a sentence to fit a keyword in.
