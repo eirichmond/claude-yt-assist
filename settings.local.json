@@ -11,7 +11,15 @@
       "Bash(pdftotext \"/Users/elliottrichmond/Documents/Client Work/Automattic/Affiliate Customer Brief_ WordPress.com AI \\(1\\).pdf\" -)",
       "WebFetch(domain:developer.wordpress.com)",
       "Bash(rm -rf commands/shared)",
-      "Bash(mkdir -p partials)"
+      "Bash(mkdir -p partials)",
+      "Bash(cat skills/story-driven-youtube-seo-writer/PROFILE.md)",
+      "Bash(cat skills/story-driven-youtube-seo-writer/reference.md)",
+      "Bash(cat partials/outro.md)",
+      "Bash(awk 'NR>=63 && NR<=171' wordpress-powered-by-playground-and-blueprints.md)",
+      "Skill(claude-in-chrome)",
+      "WebFetch(domain:github.com)",
+      "mcp__claude_ai_Google_Drive__list_recent_files",
+      "mcp__claude_ai_Google_Drive__read_file_content"
     ],
     "deny": [],
     "ask": []
