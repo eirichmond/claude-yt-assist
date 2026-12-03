@@ -12,7 +12,7 @@ Voice comes from `.claude/ELLIOTTRICHMOND.md`, which is the single source of tru
 1. **Find the core point.** Read the narrative and write down, for yourself, the one thing it's trying to explain in a single sentence. That sentence becomes the hook (stated plainly, as the voice file requires).
 2. **Explain it to a beginner.** Start from what the viewer already knows (the audience brief says what that is) and build up one step at a time. Each step should only rely on what's already been explained.
 3. **Find the gaps.** Wherever the explanation leans on a term or idea that hasn't been explained, either explain it in one plain sentence or cut it. Jargon stays only if the viewer will meet it again in real life, and then it gets defined the first time it appears.
-4. **Simplify with one example.** Where an idea is abstract, ground it in one concrete example, ideally from Elliott's own work if the narrative gives one. One good analogy is fine; a string of them isn't.
+4. **Simplify with one example.** Where an idea is abstract, ground it in one concrete example, ideally from Elliott's own work if the narrative gives one. Only use an analogy if the narrative brings one or it's an everyday thing that maps one to one (see "How my analogies work" in the voice file), and spell it out in full.
 5. **Check it's still true.** Simple must never mean wrong. If simplifying a point would make it inaccurate, keep the nuance and explain it plainly instead.
 
 ## Shape

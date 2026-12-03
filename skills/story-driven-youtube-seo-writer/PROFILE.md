@@ -25,9 +25,7 @@ Within that flow, state the point first and then explain it.
 
 ## Tone calibration
 
-Dry, self-aware humour with the odd dig at over-engineered solutions. The humour stays light: one good line beats three forced ones, and it never gets in the way of the explanation.
-
-Example of the register: "You can do it that way, but you probably shouldn't."
+Plain and warm, the way I'd explain it to a client over a brew. Humour comes from the situation (something going tits up, a daft plugin setting), told as it happened, never from a crafted line. If a sentence sounds like it was written to be quoted, rewrite it plainly. See "How I Actually Talk" in the voice file.
 
 ## Litmus test
 

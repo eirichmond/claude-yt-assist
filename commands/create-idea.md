@@ -17,10 +17,18 @@ Work out four things from the input: the **title**, **keyword one**, **keyword t
    - What do viewers not need to know?
 2. **Folder.** Slugify the title (lowercase, spaces to hyphens, strip anything that isn't slug friendly). Create a folder with that slug in the vault root, and inside it a markdown file with the same slug.
 3. **Keyword research.** Run vidIQ keyword research on both keywords and their close variants. Record monthly volume, competition and trend direction for the strongest phrases, and note where word order changes the volume. If vidIQ isn't available, say so in the file and fall back to WebSearch. Google Trends is an optional cross-check only (see `.claude/skills/story-driven-youtube-seo-writer/reference.md`); never block on it. Use vidIQ for keyword data only: don't call its script, outline or voice tools, because `.claude/ELLIOTTRICHMOND.md` is the only source for voice and they pull in transcripts of past videos.
-4. **Fact-check.** Verify every factual claim the script will rely on (release dates, version numbers, prices, limits, who announced what). Use primary sources where possible. If a claim can't be confirmed, soften the wording in the script and say so in the Sources section.
+4. **Fact-check.** Verify every factual claim the script will rely on (release dates, version numbers, prices, limits, who announced what). Use primary sources where possible. If a claim can't be confirmed, leave it out or say it plainly as my opinion, and record the detail in the Sources section. Caveats, "strictly speaking" asides and precision notes go in Sources, not in the spoken script.
 5. **Write.** Use the `story-driven-youtube-seo-writer` skill to write the script from the narrative and the brief, in the voice of `.claude/ELLIOTTRICHMOND.md`.
 6. **Outro.** End the spoken script with the outro from `.claude/partials/outro.md`, verbatim.
-7. **Length.** Count the spoken words (cue lines and headings excluded) and fill in the **Est. length** line at the top.
+7. **Read it back.** Read every spoken line against "How I Actually Talk" in the voice file and rewrite any line that has one of these tells:
+   - a neat closer or twist on the end of a sentence or section ("...and it proves nothing")
+   - a line that announces a point instead of making it ("Now the honest part", "this is where X earns its keep")
+   - a compressed analogy or allusion the listener has to decode
+   - a spoken caveat or history-lecture detail that belongs in Sources
+   - a catchphrase from the voice file that isn't in the narrative
+   - an antithesis, a sweeping generalisation ("nobody ever") or a list of three qualities
+   Ask of each line: would Elliott say this to a client over a brew? If not, say it the way he would.
+8. **Length.** Count the spoken words (cue lines and headings excluded) and fill in the **Est. length** line at the top.
 
 ## Length
 
